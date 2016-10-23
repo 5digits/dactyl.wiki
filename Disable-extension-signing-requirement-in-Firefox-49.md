@@ -1,3 +1,5 @@
+*Note: This workaround is being discussed on [issue 183](https://github.com/5digits/dactyl/issues/183).*
+
  I just built Firefox 49 on Ubuntu 14.04 Trusty, switching from Gtk3 back to Gtk2 (because there's no Gtk3 version of my Gtk2 theme, QtCurve).  Firefox 48 allowed me to install the Pentadactyl XPI I packaged, but Firefox 49 did not.  _**sigh**_
 
 A bit of googling around led me to this: http://www.ghacks.net/2016/08/14/override-firefox-add-on-signing-requirement/  I followed the instructions, restarted Firefox, and it worked, enabling me to install unsigned XPI extensions without rebuilding Firefox.
