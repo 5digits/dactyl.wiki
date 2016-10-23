@@ -1,4 +1,4 @@
-*Note: This workaround is being discussed on [issue 183](https://github.com/5digits/dactyl/issues/183).*
+*Note: This workaround is being discussed on [issue 183](https://github.com/5digits/dactyl/issues/183).  As more definitive information is found, it may be added here.*
 
  I just built Firefox 49 on Ubuntu 14.04 Trusty, switching from Gtk3 back to Gtk2 (because there's no Gtk3 version of my Gtk2 theme, QtCurve).  Firefox 48 allowed me to install the Pentadactyl XPI I packaged, but Firefox 49 did not.  _**sigh**_
 
