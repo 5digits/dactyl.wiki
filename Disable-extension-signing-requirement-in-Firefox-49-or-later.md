@@ -24,6 +24,8 @@ pref("general.config.filename", "config.js");
 
 Now you should be able to install unsigned extensions.
 
+On Windows x64 with Firefox x64 builds, the `config.js` file should go into: `C:\Program Files\Mozilla Firefox\defaults\pref\config.js` and the `config-prefs.js` file should go into: `C:\Program Files\Mozilla Firefox\config-prefs.js`.
+
 If (when?) Mozilla "plugs" this "hole", it should be possible to rebuild Firefox to disable extension signing by doing this:
 
 *  Download and extract the Firefox source (e.g. on Debian/Ubuntu, `apt-get source firefox`)..
