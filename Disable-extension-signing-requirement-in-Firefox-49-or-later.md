@@ -50,3 +50,7 @@ const SIGNED_TYPES = new Set([
 ```
 *  Remove `extension` and `webextension` from the set.
 *  Build and install Firefox (out of scope for these instructions).
+
+## Notes
+
+This has been verified to work on Firefox 52.0.2.
