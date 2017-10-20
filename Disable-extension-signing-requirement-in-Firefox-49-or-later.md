@@ -8,10 +8,16 @@ I think this should be documented somewhere prominently, as it saves a *lot* of 
 
 *  Create file `/usr/lib/firefox/config.js` with the following content:
 ```js
-// A commented line at the top seems to be necessary on Mac OS X and some Windows systems (who knows why)
+//
 try {
-    Components.utils.import("resource://gre/modules/addons/XPIProvider.jsm", {})
-        .eval("SIGNED_TYPES.clear()");
+Components.utils.import("resource://gre/modules/addons/XPIProvider.jsm", {})
+.eval("SIGNED_TYPES.clear()");
+}
+catch(ex) {}
+
+try {
+Components.utils.import("resource://gre/modules/addons/XPIInstall.jsm", {})
+.eval("SIGNED_TYPES.clear()");
 }
 catch(ex) {}
 ```
