@@ -59,4 +59,4 @@ const SIGNED_TYPES = new Set([
 
 ## Notes
 
-This has been verified to work on Firefox 52.0.2.
+This has been verified to work on Firefox 54
